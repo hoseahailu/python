@@ -21,13 +21,13 @@
 
 # print("The average weight is", average)
 
-# Task 3.5
-temp1 = int(input("Enter Temprature 1: "))
-temp2 = int(input("Enter Temprature 2: "))
-temp3 = int(input("Enter Temprature 3: "))
+# # Task 3.5
+# temp1 = int(input("Enter Temprature 1: "))
+# temp2 = int(input("Enter Temprature 2: "))
+# temp3 = int(input("Enter Temprature 3: "))
 
-total = temp1 + temp2 + temp3
-average = total / 3
+# total = temp1 + temp2 + temp3
+# average = total / 3
 
-print("The Total is", total)
-print("The Average is", average)
+# print("The Total is", total)
+# print("The Average is", average)
