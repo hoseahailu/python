@@ -22,11 +22,11 @@
 # else:
 #     print("Hello stranger")
 
-# Task 5.5
-num1 = int(input("Enter the first number "))
-num2 = int(input("Enter the second number "))
+# # Task 5.5
+# num1 = int(input("Enter the first number "))
+# num2 = int(input("Enter the second number "))
 
-if num1 > 10:
-    print(num1 + num2)
-else:
-    print(num1 * num2)
+# if num1 > 10:
+#     print(num1 + num2)
+# else:
+#     print(num1 * num2)
